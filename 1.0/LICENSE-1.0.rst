@@ -1,0 +1,151 @@
+=======================================================================================
+Elemental Formation Non-Commercial Magnesium License, Version 1.0 (EF-NC-Magnesium 1.0)
+=======================================================================================
+
+:Metadata: Canonical URL: https://storage.canonique.co/licenses/ef-nc-magnesium/1.0/LICENSE-1.0.txt
+
+Copyright (c) <YEAR> <COPYRIGHT HOLDER>
+
+Preamble
+--------
+
+The Elemental Formation (EF) Licenses are a structured family of modern software licenses published by Canonique. Each element marks a distinct, predictable tier of rights and obligations—progressing by atomic order from public-domain dedication and permissive licensing through weak, distribution-level, network, and hyper-copyleft—built on consistent definitions, explicit patent terms, and clear legal drafting.
+
+The Elemental Formation Non-Commercial Magnesium License, Version 1.0 (EF-NC-Magnesium 1.0) is a source-available variant of EF-Magnesium 1.0 adding non-commercial restrictions. It retains EF-Magnesium's distribution-level source-availability model, peer-to-peer transmission convenience, explicit patent terms, and absence of network/SaaS triggers or DRM and anti-tivoization obligations, while granting authors tighter control over how the Software may be used or redistributed.
+
+For authors and maintainers, EF-NC-Magnesium 1.0 protects the project so that distributed derivatives remain under this License with Complete Corresponding Source; commercial exploitation requires a separate written commercial license from the Licensor. Contributions follow clear inbound-equals-outbound terms without forced copyright assignment, and explicit patent grants with defensive patent retaliation remain built in.
+
+For eligible non-commercial users and redistributors, EF-NC-Magnesium 1.0 guarantees transparent access to Complete Corresponding Source free of accounts, tracking, paywalls, or CAPTCHAs. Recipients can run, study, modify, and share the Software for personal, educational, academic, non-profit, or 30-day non-production evaluation purposes without network/SaaS source-disclosure triggers or device signing-key rules, share binaries over peer-to-peer networks (such as BitTorrent) by pointing peers to a barrier-free public source location, and rely on a 30-day cure period for accidental first-time mistakes.
+
+To apply this License, attach the copyright notice and a copy of or prominent reference to this License to the Software (optionally specifying "or any later version"). Because EF-NC-Magnesium 1.0 carries additional restrictions, it is a source-available license rather than an open-source license and does not include secondary-license compatibility.
+
+This Preamble is provided for explanation only and does not form part of the legally binding Terms and Conditions below. In the event of any discrepancy, the Terms and Conditions control.
+
+Terms and Conditions
+--------------------
+
+1. Definitions
+--------------
+
+"Source form" means the preferred form for making modifications to the Software, including but not limited to human-readable software source code, documentation source, build scripts, and configuration files. Deliberately obfuscated code or intermediate forms such as the output of a preprocessor or translator do not constitute Source form.
+
+"Object form" means any form resulting from mechanical transformation or translation of a Source form, including but not limited to compiled object code, executable binaries, generated documentation, and conversions to other media types.
+
+"Software" means the work of authorship made available under this License, as indicated by a copyright notice included in or attached to the work.
+
+"Licensor" means the copyright holder or entity authorized by the copyright holder that is granting this License.
+
+"Contributor" means the Licensor and any individual or legal entity on behalf of whom a Contribution has been received by the Licensor and subsequently incorporated within the Software.
+
+"Contribution" means any work of authorship, including the original version of the Software and any modifications or additions to that Software, that is intentionally submitted to the Licensor for inclusion in the Software by the copyright owner or by an individual or legal entity authorized to submit on behalf of the copyright owner. For the purposes of this definition, "submitted" means any form of electronic, verbal, or written communication sent to the Licensor or its representatives for the purpose of discussing and improving the Software, excluding communication that is conspicuously marked or otherwise designated in writing by the copyright owner as "Not a Contribution."
+
+"You" (or "Your") means an individual or legal entity exercising permissions granted by this License.
+
+"Commercial Use" means any use of the Software or a Work Based on the Software that is primarily intended for or directed toward commercial advantage, monetary compensation, or the business operations of a for-profit organization, directly or indirectly. Without limitation, Commercial Use includes: (i) selling, licensing, renting, or charging fees for the Software, a product incorporating it, or a hosted, cloud, SaaS, or API service powered by it; (ii) offering a product or service using the Software at no charge while monetizing it through advertising, sponsorships, paid tiers, subscriptions, or data brokerage; (iii) internal use within a for-profit business or commercial entity to develop, build, test, operate, or deliver commercial products or services (with no small-business or revenue-threshold exemption); and (iv) using the Software to perform paid contracting, consulting, or client services. Commercial Use does NOT include: (1) personal, hobbyist, or educational use by an individual with no commercial monetization; (2) non-commercial teaching or publicly funded non-commercial academic research by accredited schools, universities, students, or research institutions; (3) non-commercial charitable or public-interest activities of a registered non-profit organization (excluding its commercial subsidiaries or paid commercial services); (4) non-production internal evaluation or benchmarking by a commercial entity for up to thirty (30) days solely to decide whether to obtain a commercial license from the Licensor; (5) voluntary, non-transactional donations (such as individual sponsorships) where no features, access, or copies are gated behind payment; or (6) submitting a Contribution to the Licensor.
+
+"Work Based on the Software" means the Software, any modified version of it, and any work that contains the Software or a part of it, is derived from it, or is linked with it, statically or dynamically, so as to form a single program or library with it. A Work Based on the Software remains one when it is copied or Distributed without further change.
+
+"Aggregate" means a collection of separate and independent works placed on the same storage or distribution medium, or in the same package, that are not combined with the Software so as to form a single program or library and are not extensions of it. A work in an Aggregate is not a Work Based on the Software merely because it is in the Aggregate.
+
+"Complete Corresponding Source" means, for a work in Object form, all of the Source form needed to generate, install, and (for an executable work) run that exact work and to modify it, including the scripts used to control those activities, the interface definition files, and the source of every library or component the work is specifically designed to require, but excluding System Libraries, general-purpose tools that are used unmodified to perform those activities and are not part of the work, and any signing keys, authorization keys, or device-specific installation information. For a work in Source form, it is that Source form itself. Complete Corresponding Source must correspond exactly to the version of the work Distributed, must be complete, and must be in Source form: obfuscated, minified, encrypted, or machine-generated intermediate code is not Complete Corresponding Source.
+
+"System Library" means a library or component that is part of, or normally distributed with, an operating system, a compiler, or an interpreter on which the work runs, and that is not distributed with the work as part of it.
+
+"Your Organization" means You, any legal entity that controls, is controlled by, or is under common control with You, and the employees and contractors of each of them acting on its behalf.
+
+"Distribute" means to give or transmit a copy of a work, in Source form or Object form, to any person or entity outside Your Organization, by any means (including physical media, network download, or peer-to-peer transmission), whether alone or as part of or together with another work. Letting a person or entity outside Your Organization interact with a work through a computer network without giving or transmitting a copy of it (such as hosting a server or cloud service) is not Distributing it.
+
+2. Grant of Copyright License, No Sublicensing, and Contributions
+-----------------------------------------------------------------
+
+(a) Copyright Grant. Subject to the terms and conditions of this License, each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free copyright license, irrevocable except as stated in Section 7, to use, copy, reproduce, modify, prepare derivative works of, publicly display, publicly perform, and Distribute the Software and any Work Based on the Software in Source form or Object form, solely for non-commercial purposes (excluding any Commercial Use).
+
+(b) Non-Commercial Restriction. You may NOT use, copy, or Distribute the Software or a Work Based on the Software for Commercial Use, and You may NOT sell it. Any Commercial Use requires a separate written commercial license from the Licensor.
+
+(c) No Sublicensing and Automatic Licensing. This License does not permit sublicensing. Each time You Distribute the Software or a Work Based on the Software, each recipient automatically receives a license from each Contributor, under this License, to exercise the rights granted by it. You are not responsible for others' compliance with this License.
+
+(d) Submission of Contributions. Unless You explicitly state otherwise, any Contribution intentionally submitted for inclusion in the Software by You to the Licensor shall be licensed under the terms and conditions of this License, without any additional terms or conditions. Submitting a Contribution does not transfer copyright ownership; You retain ownership of Your Contribution and warrant only that You have the authority to grant the licenses herein for Your Contribution. The Licensor is under no obligation to review, accept, or incorporate any Contribution, and the copyright and patent licenses granted by a Contributor with respect to a Contribution apply upon its incorporation into the Software or its distribution by the Contributor under this License.
+
+3. Conditions
+-------------
+
+When You Distribute the Software or a Work Based on the Software, in Source form or Object form, the following conditions apply:
+
+(a) Notices. You must keep intact the above copyright notice, this License or the canonical URL of this License, the patent provisions, the non-endorsement terms, and the disclaimers, in the Source form and in the documentation or other materials provided with the Object form.
+
+(b) Change Notices. Every file that You changed must carry a prominent notice stating that You changed it and the date of the change, and every file that You added must carry a copyright notice and a statement that it is licensed under this License.
+
+4. Distribution-Level Copyleft and Source Form
+----------------------------------------------
+
+(a) Whole-Work Copyleft. When You Distribute a Work Based on the Software, You must license the whole Work Based on the Software under this License, and only under this License, and You must make its Complete Corresponding Source available as stated in Section 4(b) or Section 4(c). Linking the Software, statically or dynamically, with another work forms a Work Based on the Software.
+
+(b) Access to Complete Corresponding Source. When You Distribute the Software or a Work Based on the Software in Object form (other than solely by peer-to-peer transmission under Section 4(c)), You must make its Complete Corresponding Source available to every recipient, at no charge other than a reasonable fee for physical media, by at least one of the following means:
+
+(i) Accompanying Source: included in Source form with every copy You Distribute;
+
+(ii) Written Offer: accompanied by a written offer, valid for at least three (3) years from the last time You Distribute that version and for as long as You offer spare parts or customer support for that product model, to give anyone who possesses the Object form the Complete Corresponding Source on durable physical media or via direct network download; or
+
+(iii) Direct Network Access: at a network location named in a prominent notice accompanying every copy, kept available for at least three (3) years from the last time You Distribute that version, from which anyone can download the Complete Corresponding Source directly without creating an account, signing in, registering, accepting cookies or any other tracking, solving a CAPTCHA or any other challenge, paying, agreeing to any terms, or completing any other prior step.
+
+You must not name or link to source that does not correspond exactly to the version You Distribute, and naming such source does not satisfy this Section. You may give any required notice in any manner reasonable for the medium; no particular technology, interface, or act of acceptance is required.
+
+(c) Peer-to-Peer Transmission. You may Distribute the Software or a Work Based on the Software in Object form using peer-to-peer transmission (such as BitTorrent or a similar decentralized transfer protocol), provided that You inform other peers where both the Object form and the Complete Corresponding Source for that exact version are being offered to the general public at no charge in accordance with Section 4(b)(iii). When Distributing solely under this Section 4(c), You are not required to host or serve the Complete Corresponding Source Yourself, provided that the identified public network location genuinely offers the exact Complete Corresponding Source without access barriers as required by Section 4(b)(iii).
+
+(d) Aggregates. Including the Software or a Work Based on the Software in an Aggregate does not cause this License to apply to the other works in the Aggregate. This License places no condition on any other software merely distributed along with the Software.
+
+(e) Private Internal Use and Network Hosting. Using, copying, modifying, and running the Software or a Work Based on the Software within Your Organization, or letting persons or entities outside Your Organization interact with it through a computer network without Distributing copies of it, is permitted and does not trigger the obligations of Sections 3 and 4. Nothing in this Section 4(e) permits Commercial Use of the Software or a Work Based on the Software.
+
+5. No Further Legal Restrictions
+--------------------------------
+
+You may not impose any further legal restriction on the exercise of the rights granted by this License. In particular, as a condition of receiving, using, modifying, or Distributing the Software or a Work Based on the Software, You may not require any recipient:
+
+(a) No Mandatory NDA. to enter into a non-disclosure, confidentiality, or similar agreement concerning the work or its source;
+
+(b) No Forced Assignment. to assign, transfer, or exclusively license to anyone the copyright or patent rights in that recipient's own modifications, or to grant rights in them broader than those this License grants; a recipient may still choose to contribute under terms it accepts voluntarily, but that choice may not be a condition of any right under this License; or
+
+(c) No Forced Arbitration. to resolve disputes concerning the work by mandatory arbitration, to waive the right to bring or join an action before a court, or to waive the right to take part in a collective or class action.
+
+For the avoidance of doubt, this License does not impose anti-circumvention, digital-rights-management, or device installation-information obligations.
+
+You may offer non-commercial support, warranty, or liability obligations of Your own, provided that You make clear that they are offered by You alone and not by any other Contributor, and provided that You do not engage in Commercial Use.
+
+6. Grant of Patent License and Retaliation
+------------------------------------------
+
+(a) Patent Grant. Subject to the terms and conditions of this License, each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable (except as stated in Section 6(b)) patent license to make, have made, use, import, and otherwise transfer the Software solely for non-commercial purposes (excluding any Commercial Use), where such license applies only to those patent claims licensable by such Contributor that are necessarily infringed by their Contribution(s) alone or by combination of their Contribution(s) with the Software to which such Contribution(s) was submitted.
+
+(b) Patent Retaliation. If You institute patent litigation against any entity alleging that the Software or a Contribution incorporated within the Software constitutes direct or contributory patent infringement (other than a defensive counterclaim or cross-claim asserted in response to a patent infringement action brought against You), then any patent licenses granted to You under this License for that Software shall terminate as of the date such litigation is filed.
+
+7. Termination and Cure
+-----------------------
+
+If You fail to comply with this License, Your rights under it terminate automatically. For a first-time failure to comply—meaning You have not previously received notice of non-compliance with this License from that Contributor—Your rights are reinstated if You cure the failure within thirty (30) days after You first receive notice of it from that Contributor, and permanently if that Contributor does not notify You within sixty (60) days after You cure it. For any subsequent failure to comply after a prior notice from that Contributor, Your rights terminate permanently upon breach and may be reinstated only by express written authorization from the Licensor. Termination does not affect the rights of anyone who received copies or rights from You in compliance with this License, and Section 6(b) continues to govern patent retaliation.
+
+8. Non-Endorsement
+------------------
+
+Neither the name of the copyright holder nor the names of its contributors, developer group, or organization may be used to endorse or promote products derived from this Software without specific prior written permission. Nothing in this License grants any rights in any trademarks, service marks, or logos.
+
+9. Disclaimer of Warranty and Limitation of Liability
+-----------------------------------------------------
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT.
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE COPYRIGHT HOLDER, CONTRIBUTORS, DEVELOPER GROUP, OR ORGANIZATION BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+10. Future Versions, Severability, and Canonical Language
+---------------------------------------------------------
+
+If the Software specifies that this Version 1.0 of this License "or any later version" applies to it, You may, at Your option, follow the terms and conditions either of this Version 1.0 or of any later version published by the license steward.
+
+If any provision of this License is held invalid or unenforceable under applicable law, that provision shall be limited or reformed to the minimum extent necessary to make it enforceable, and the remaining provisions shall remain in full force and effect.
+
+The English (en-US) version of this License is the sole canonical and legally binding text. Any translation is provided for convenience only and has no legal effect in the event of a discrepancy.
+
+----
+
+License of this license text: License-PL 1.0 or any later version (https://storage.canonique.co/licenses/license-pl/1.0/LICENSE-1.0.txt).
+
+You may replace <YEAR> and <COPYRIGHT HOLDER> when adopting this License for a work.
